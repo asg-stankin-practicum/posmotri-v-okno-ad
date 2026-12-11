@@ -74,7 +74,9 @@ ol {
 }
 
 .content__list-container {
-	height: 399px;
+	width: 397px;
+	height: 298px;
+	margin-left: 2px;
 	overflow-y: scroll;
 }
 
@@ -154,11 +156,19 @@ ol {
 	font-family: 'Oswald', 'Fira Sans Condensed', sans-serif;
 	text-transform: uppercase;
 	font-size: 30px;
-	line-height: 1em;
+	line-height: 1.5em;
 	max-width: 196px;
+	white-space: nowrap;
 	text-wrap: nowrap;
 	overflow-x: hidden;
 	text-overflow: ellipsis;
+	position: relative;
+	top: -5px;
+}
+
+.content__video-card-description {
+	position: relative;
+	top: -9px;
 }
 
 .content__video-card-description {
@@ -238,5 +248,43 @@ ol {
 	cursor: pointer;
 }
 
-/* Шаг 5. Стилизуем кнопки и их состояния */
+.search-form__checkbox-list > .search-form__label:hover {
+	text-decoration: underline;
+}
 
+/* Шаг 5. Стилизуем кнопки и их состояния */
+.button {
+	border: 1px solid white;
+	color: white;
+	background: transparent;
+	font-family: 'Fira Sans Condensed', sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 22px;
+	padding: 5px 0;
+	cursor: pointer;
+}
+
+.button:hover {
+	text-decoration: underline;
+}
+
+.button:active {
+	background: #545050;
+	text-decoration: none;
+}
+
+.button:focus-visible {
+	outline: 1px solid white;
+	outline-offset: 1px;
+}
+
+.search-form__submit-button {
+	width: 194px;
+	align-self: end;
+}
+
+.more-button {
+	width: 100%;
+	margin-bottom: 2px;
+}
