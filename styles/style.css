@@ -78,6 +78,7 @@ ol {
 	height: 298px;
 	margin-left: 2px;
 	overflow-y: scroll;
+	position: relative;
 }
 
 .content__details {
@@ -93,6 +94,7 @@ ol {
 .result__video-container {
 	width: 711px;
 	margin-bottom: 16px;
+	position: relative;
 }
 
 .result__video {
@@ -307,4 +309,3 @@ ol {
 	outline: none;
 	border: 1px solid white;
 }
-
